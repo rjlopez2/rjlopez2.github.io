@@ -200,6 +200,22 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - node_modules
+  # private, never publish
+  - examples_cv
+  # repository-only files
+  - CONTRIBUTING.md
+  - CUSTOMIZE.md
+  - FAQ.md
+  - INSTALL.md
+  - README.md
+  - Dockerfile
+  - docker-compose.yml
+  - package.json
+  - package-lock.json
+  - purgecss.config.js
+  - lighthouse_results
+  - reports
 keep_files:
   - CNAME
   - .nojekyll
