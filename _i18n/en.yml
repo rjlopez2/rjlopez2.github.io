@@ -8,8 +8,8 @@ main:
   #  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   #  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
   more_info: >
-    <p>Bern University</p>
-    <p>Department of Physiology</p>
+    <p>University of Bern</p>
+    <p>Data Science Lab & Microscopy Imaging Center</p>
     <p>Switzerland</p>
   subtitle: ""
 titles:
@@ -27,7 +27,7 @@ titles:
   submenus: submenus
   unk: page not found
 descriptions:
-  about: A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  about: Bioimage analyst and research software developer at the University of Bern, co-developer of the VIBE Desktop image analysis platform.
   archive-category: an archive of posts in this category
   archive-tag: an archive of posts with this tag
   archive-year: an archive of posts from this year

@@ -1,124 +1,71 @@
-# - title: General Information
-#   type: map
-#   contents:
-#     - name: Full Name
-#       value: Albert Einstein
-#     - name: Date of Birth
-#       value: 14th March 1879
-#     - name: Languages
-#       value: English, German
-
 - title: Experience
   type: time_table
   contents:
-    - title: Research Assistant
-      institution: Department of Physiology, University of Bern
-      year: 2022 - Now
+    - title: Bioimage Analysis & Scientific Computing Specialist
+      institution: University of Bern
+      department: Data Science Lab & Microscopy Imaging Center
+      year: 03/2025 - now
       description:
-        - Electro-Mechanical crosstalk in the beating heart in the long and short QT-syndromes.
-        - title: Supervisor
-          contents:
-            - Prof. Dr. Med. Katja Odening
-        - title: Technics
-          contents:
-            - Image acquisition and analysis of of voltage and calcium cardiac optical mapping signals.
-            - GPU accelerated advanced image processing, segmentation, motion tracking.
-            - GUI and software development, data analysis and visualization.
+        - Co-developer and documentation/training lead of <a href="https://dsl-unibe-ch.github.io/vibe-documentation/">VIBE Desktop</a>, a browser-based image analysis platform on the university HPC.
+        - Curate and test containerized analysis tools (Fiji, napari, QuPath, Cellpose and more).
+        - Write the user documentation, coordinate <a href="https://doi.org/10.5281/zenodo.22096552">releases</a> and teach trainings.
+        - Build scalable pipelines for large microscopy data (SLURM, Dask, Zarr).
+    - title: Principal Image Data Scientist
+      institution: University of Bern
+      department: Translational Cardiology / Electrophysiology Unit
+      year: 07/2022 - 01/2025
+      description:
+        - Electro-mechanical crosstalk in the beating heart in the long and short QT syndromes.
+        - Computational pipelines for multi-modal data, including voltage and calcium optical mapping, ECG and physiological signals.
+        - Python libraries and GUI applications for reproducible analysis, including the napari plugin napari-omaas.
+        - GPU-accelerated image processing, segmentation and motion tracking; deep learning (PyTorch, TensorFlow) for segmentation, classification and predictive modeling.
     - title: Postdoctoral Fellow
-      institution: Department of Physiology, University of Bern
-      year: 2018 - 2022
+      institution: University of Bern
+      department: Department of Physiology, Cardiac Calcium Signalling Unit
+      year: 07/2018 - 06/2022
       description:
-        - CERCA role of intracellular calcium signals in a CPVT mouse model carrying a RyR mutation.
+        - Role of SERCA and intracellular calcium signals in a CPVT mouse model carrying a RyR2 mutation.
+        - Advanced confocal microscopy of live and fixed cells to study calcium dynamics and cardiac disease mechanisms.
+        - Custom software for image and data analysis, such as the R package AnlysisOfWaves.
         - title: Supervisor
           contents:
             - Prof. Dr. Med. Ernst Niggli (Emeritus)
-        - title: Technics
-          contents:
-            - Confocal microscopy.
-            - Image processing and analysis.
-            - Inmmunochemistry, molecular biology, phosphorilation signaling.
-
     - title: PhD Researcher
       institution: University of Basel, Basel, Switzerland
-      year: 2012-2016
+      year: 2012 - 2016
       description:
-        - Local and global calium signals in skeletal and smooth muscle cells carrying a Malignant Hypertehrmia mutation in the RyR calcium channel.
-        - title: Supervisor(s)
+        - Local and global calcium signals in skeletal and smooth muscle cells carrying a malignant hyperthermia mutation in the RyR1 calcium channel.
+        - Calcium imaging, confocal microscopy, biochemistry and molecular biology.
+        - title: Supervisors
           contents:
-            - Prof. Dr. Susan Treves.
-            - Prof. Dr. Med. Francesco Zorzato.
-        - title: Technics
-          contents:
-            - Calcium signaling.
-            - Confocal microscopy.
-            - Biochemestry and molecular biology.
+            - Prof. Dr. Susan Treves
+            - Prof. Dr. Med. Francesco Zorzato
 
 - title: Education
   type: time_table
   contents:
-    - title: CAS in Advance Machine Learning
+    - title: CAS in Advanced Machine Learning
       institution: University of Bern, Bern, Switzerland
-      year: 2023-present
-      description: "Design, tune, train and measure performance of neural networks with advanced deep learning libraries."
+      year: 2023 - 2024
+      description:
+        - Design, tune, train and evaluate neural networks with modern deep learning libraries.
     - title: CAS in Applied Data Science
       institution: University of Bern, Bern, Switzerland
-      year: 2021-2022
+      year: 2021 - 2022
       description:
-        - "Grasp theoretical and practical foundations of the full data cycle: from planning, acquisition, exploration and visualisation, to inference, machine learning, deep learning, best practices and ethics."
+        - "The full data cycle: planning, acquisition, exploration and visualisation, inference, machine learning, deep learning, best practices and ethics."
     - title: PhD in Cell Biology
       institution: University of Basel, Basel, Switzerland
-      year: 2012-2016
+      year: 2012 - 2016
       description:
-        - International PhD Program In Biomedicine and Cell Biology.
+        - International PhD Program in Biomedicine and Cell Biology.
         - title: "Thesis:"
           contents:
             - Study of calcium sparks in skeletal and smooth muscle cells in normal and pathological conditions.
-
-    - title: Bachelor in Biology
+    - title: Licenciatura in Biology (Bachelor + Master equivalent)
       institution: University of Carabobo, Valencia, Venezuela
-      year: 2005-2011
+      year: 2005 - 2011
       description:
-        - Mayor in Biology
         - title: "Thesis:"
           contents:
             - Efecto del ácido 3-O-piranosil-ursólico extraído de hojas de Aspidosperma fendleri y del ácido pomólico proveniente de hojas de Licania pittieri sobre cardiomiocitos de rata.
-
-- title: Open Source Contributions
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/rjlopez2/napari-omaas#napari-omaas">napari-omaas</a>
-      year: 2022-now
-      description: A napari plugin to acquire and analyze optical mapping data.
-    - title: <a href="https://github.com/rjlopez2/napari-sif-reader#napari-sif-reader">napari-sif-reader</a>
-      year: 2022-now
-      description: A napari plugin to read .sif format files from Andor Technology.
-    - title: <a href="https://github.com/fujiisoup/sif_parser#sif_parser">sif_parser</a>
-      year: 2023-now
-      description: A small package to read Andor Technology Multi-Channel files.
-    - title: <a href="https://github.com/rjlopez2/AnlysisOfWaves#anlysisofwaves">AnlysisOfWaves</a>
-      year: 2020-2022
-      description: A R package containing methods for analysis of calcium waves.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 2015
-      items:
-        - Gordon Research Conferences Travel Grant
-
-# - title: Academic Interests
-#   type: nested_list
-#   contents:
-#     - title: Topic 1.
-#       items:
-#         - Description 1.
-#         - Description 2.
-#     - title: Topic 2.
-#       items:
-#         - Description 1.
-#         - Description 2.
-
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Birdwatching, analog photography, astrophotography, dancing, cooking, traveling, IoT, tinkering.
