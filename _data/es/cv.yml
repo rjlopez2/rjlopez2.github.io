@@ -1,124 +1,71 @@
-# - title: General Information
-#   type: map
-#   contents:
-#     - name: Full Name
-#       value: Albert Einstein
-#     - name: Date of Birth
-#       value: 14th March 1879
-#     - name: Languages
-#       value: English, German
-
 - title: Experiencia
   type: time_table
   contents:
-    - title: Research Assistant
-      institution: Department of Physiology, University of Bern
-      year: 2022 - hoy
+    - title: Especialista en Análisis de Bioimágenes y Computación Científica
+      institution: Universidad de Berna
+      department: Data Science Lab & Microscopy Imaging Center
+      year: 03/2025 - actual
       description:
-        - Electro-Mechanical crosstalk in the beating heart in the long and short QT-syndromes.
+        - Codesarrollador y responsable de documentación y formación de <a href="https://dsl-unibe-ch.github.io/vibe-documentation/">VIBE Desktop</a>, una plataforma de análisis de imágenes en el navegador que funciona sobre el HPC de la universidad.
+        - Selecciono y pruebo herramientas de análisis en contenedores (Fiji, napari, QuPath, Cellpose y más).
+        - Escribo la documentación de usuario, coordino las <a href="https://doi.org/10.5281/zenodo.22096552">versiones</a> e imparto formaciones.
+        - Desarrollo pipelines escalables para grandes volúmenes de datos de microscopía (SLURM, Dask, Zarr).
+    - title: Científico Principal de Datos de Imagen
+      institution: Universidad de Berna
+      department: Translational Cardiology / Electrophysiology Unit
+      year: 07/2022 - 01/2025
+      description:
+        - Interacción electromecánica en el corazón latiente en los síndromes de QT largo y QT corto.
+        - Pipelines computacionales para datos multimodales, incluidos mapeo óptico de voltaje y calcio, ECG y señales fisiológicas.
+        - Librerías de Python y aplicaciones con interfaz gráfica para análisis reproducibles, incluido el plugin de napari napari-omaas.
+        - Procesamiento de imágenes acelerado por GPU, segmentación y seguimiento de movimiento; deep learning (PyTorch, TensorFlow) para segmentación, clasificación y modelos predictivos.
+    - title: Investigador Postdoctoral
+      institution: Universidad de Berna
+      department: Departamento de Fisiología, Cardiac Calcium Signalling Unit
+      year: 07/2018 - 06/2022
+      description:
+        - Papel de SERCA y de las señales de calcio intracelular en un modelo murino de CPVT portador de una mutación en RyR2.
+        - Microscopía confocal avanzada en células vivas y fijadas para estudiar la dinámica del calcio y los mecanismos de enfermedades cardíacas.
+        - Software propio para el análisis de imágenes y datos, como el paquete de R AnlysisOfWaves.
         - title: Supervisor
           contents:
-            - Prof. Dr. Med. Katja Odening
-        - title: Technics
-          contents:
-            - Image acquisition and analysis of of voltage and calcium cardiac optical mapping signals.
-            - GPU accelerated advanced image processing, segmentation, motion tracking.
-            - GUI and software development, data analysis and visualization.
-    - title: Postdoctoral Fellow
-      institution: Department of Physiology, University of Bern
-      year: 2018 - 2022
+            - Prof. Dr. Med. Ernst Niggli (Emérito)
+    - title: Investigador Doctoral
+      institution: Universidad de Basilea, Basilea, Suiza
+      year: 2012 - 2016
       description:
-        - CERCA role of intracellular calcium signals in a CPVT mouse model carrying a RyR mutation.
-        - title: Supervisor
+        - Señales de calcio locales y globales en células de músculo esquelético y liso portadoras de una mutación de hipertermia maligna en el canal de calcio RyR1.
+        - Imagen de calcio, microscopía confocal, bioquímica y biología molecular.
+        - title: Supervisores
           contents:
-            - Prof. Dr. Med. Ernst Niggli (Emeritus)
-        - title: Technics
-          contents:
-            - Confocal microscopy.
-            - Image processing and analysis.
-            - Inmmunochemistry, molecular biology, phosphorilation signaling.
-
-    - title: PhD Researcher
-      institution: University of Basel, Basel, Switzerland
-      year: 2012-2016
-      description:
-        - Local and global calium signals in skeletal and smooth muscle cells carrying a Malignant Hypertehrmia mutation in the RyR calcium channel.
-        - title: Supervisor(s)
-          contents:
-            - Prof. Dr. Susan Treves.
-            - Prof. Dr. Med. Francesco Zorzato.
-        - title: Technics
-          contents:
-            - Calcium signaling.
-            - Confocal microscopy.
-            - Biochemestry and molecular biology.
+            - Prof. Dr. Susan Treves
+            - Prof. Dr. Med. Francesco Zorzato
 
 - title: Educación
   type: time_table
   contents:
-    - title: CAS in Advance Machine Learning
-      institution: University of Bern, Bern, Switzerland
-      year: 2023-present
-      description: "Design, tune, train and measure performance of neural networks with advanced deep learning libraries."
-    - title: CAS in Applied Data Science
-      institution: University of Bern, Bern, Switzerland
-      year: 2021-2022
+    - title: CAS en Machine Learning Avanzado
+      institution: Universidad de Berna, Berna, Suiza
+      year: 2023 - 2024
       description:
-        - "Grasp theoretical and practical foundations of the full data cycle: from planning, acquisition, exploration and visualisation, to inference, machine learning, deep learning, best practices and ethics."
-    - title: PhD in Cell Biology
-      institution: University of Basel, Basel, Switzerland
-      year: 2012-2016
+        - Diseño, ajuste, entrenamiento y evaluación de redes neuronales con librerías modernas de deep learning.
+    - title: CAS en Ciencia de Datos Aplicada
+      institution: Universidad de Berna, Berna, Suiza
+      year: 2021 - 2022
       description:
-        - International PhD Program In Biomedicine and Cell Biology.
-        - title: "Thesis:"
+        - "El ciclo completo de los datos: planificación, adquisición, exploración y visualización, inferencia, machine learning, deep learning, buenas prácticas y ética."
+    - title: Doctorado en Biología Celular
+      institution: Universidad de Basilea, Basilea, Suiza
+      year: 2012 - 2016
+      description:
+        - Programa Internacional de Doctorado en Biomedicina y Biología Celular.
+        - title: "Tesis:"
           contents:
-            - Study of calcium sparks in skeletal and smooth muscle cells in normal and pathological conditions.
-
-    - title: Bachelor in Biology
-      institution: University of Carabobo, Valencia, Venezuela
-      year: 2005-2011
+            - Estudio de las chispas de calcio en células de músculo esquelético y liso en condiciones normales y patológicas.
+    - title: Licenciatura en Biología (equivalente a Bachelor + Master)
+      institution: Universidad de Carabobo, Valencia, Venezuela
+      year: 2005 - 2011
       description:
-        - Mayor in Biology
-        - title: "Thesis:"
+        - title: "Tesis:"
           contents:
             - Efecto del ácido 3-O-piranosil-ursólico extraído de hojas de Aspidosperma fendleri y del ácido pomólico proveniente de hojas de Licania pittieri sobre cardiomiocitos de rata.
-
-- title: Contribuciones de Código Abierto
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/rjlopez2/napari-omaas#napari-omaas">napari-omaas</a>
-      year: 2022-now
-      description: A napari plugin to acquire and analyze optical mapping data.
-    - title: <a href="https://github.com/rjlopez2/napari-sif-reader#napari-sif-reader">napari-sif-reader</a>
-      year: 2022-now
-      description: A napari plugin to read .sif format files from Andor Technology.
-    - title: <a href="https://github.com/fujiisoup/sif_parser#sif_parser">sif_parser</a>
-      year: 2023-now
-      description: A small package to read Andor Technology Multi-Channel files.
-    - title: <a href="https://github.com/rjlopez2/AnlysisOfWaves#anlysisofwaves">AnlysisOfWaves</a>
-      year: 2020-2022
-      description: A R package containing methods for analysis of calcium waves.
-
-- title: Premios y Reconocimientos
-  type: time_table
-  contents:
-    - year: 2015
-      items:
-        - Gordon Research Conferences Travel Grant
-
-# - title: Academic Interests
-#   type: nested_list
-#   contents:
-#     - title: Topic 1.
-#       items:
-#         - Description 1.
-#         - Description 2.
-#     - title: Topic 2.
-#       items:
-#         - Description 1.
-#         - Description 2.
-
-- title: Otros Intereses
-  type: list
-  contents:
-    - <u>Hobbies:</u> Birdwatching, analog photography, astrophotography, dancing, cooking, traveling, IoT, tinkering.

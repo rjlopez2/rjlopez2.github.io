@@ -9,7 +9,7 @@ main:
   #  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
   more_info: >
     <p>Universidad de Berna</p>
-    <p>Departamento de Fisiología</p>
+    <p>Data Science Lab & Microscopy Imaging Center</p>
     <p>Suiza</p>
   subtitle: ""
 titles:
@@ -27,7 +27,7 @@ titles:
   submenus: submenus
   unk: pagina no encontrada
 descriptions:
-  about: A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  about: Analista de bioimágenes y desarrollador de software científico en la Universidad de Berna, codesarrollador de la plataforma de análisis de imágenes VIBE Desktop.
   archive-category: an archive of posts in this category
   archive-tag: an archive of posts with this tag
   archive-year: an archive of posts from this year

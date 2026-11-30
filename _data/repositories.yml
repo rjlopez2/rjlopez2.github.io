@@ -2,6 +2,9 @@ github_users:
   - rjlopez2
 
 github_repos:
+  - dsl-unibe-ch/vibe-desktop
+  - dsl-unibe-ch/vibe-applications
+  - dsl-unibe-ch/vibe-documentation
   - rjlopez2/napari-omaas
   - fujiisoup/sif_parser
   - rjlopez2/napari-sif-reader
