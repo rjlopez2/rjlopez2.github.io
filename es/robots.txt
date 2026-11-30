@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://rjlopez2.github.io/es/sitemap.xml
+Sitemap: https://www.lopez-ruben.com/es/sitemap.xml
